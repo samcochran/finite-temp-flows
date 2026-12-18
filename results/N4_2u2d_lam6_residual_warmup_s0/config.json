@@ -1,0 +1,22 @@
+{
+ "theta": 0.5,
+ "shells": 3,
+ "flow": "residual",
+ "pair_map": null,
+ "depth": 2,
+ "width": 16,
+ "seed": 0,
+ "batch": 4096,
+ "mc_steps": 30,
+ "lr": 1e-05,
+ "schedule": "warmup",
+ "steps": 2000,
+ "window": 100,
+ "warmup": 200,
+ "warmup_test": 10,
+ "check": 100,
+ "N": 4,
+ "n_up": 2,
+ "coupling": 6,
+ "tag": "N4_2u2d_lam6_residual_warmup_s0"
+}

@@ -1,0 +1,22 @@
+{
+ "theta": 0.5,
+ "shells": 3,
+ "flow": "residual",
+ "pair_map": "pair_preopt_N2_1u1d_lam10",
+ "depth": 2,
+ "width": 16,
+ "seed": 1,
+ "batch": 4096,
+ "mc_steps": 30,
+ "lr": 1e-05,
+ "schedule": "plateau",
+ "steps": 10000,
+ "window": 100,
+ "warmup": 200,
+ "warmup_test": 10,
+ "check": 100,
+ "N": 2,
+ "n_up": 1,
+ "coupling": 10,
+ "tag": "N2_1u1d_lam10_residual_pair_plateau_s1"
+}
